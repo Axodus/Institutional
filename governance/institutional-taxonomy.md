@@ -79,6 +79,68 @@ The proposed lifecycle for a nucleus is:
 This is a design proposal for organizing future work. It is not evidence that
 any nucleus has reached a stage in the sequence.
 
+### 6. Cross-domain research and communication identity
+
+**Axodus Labs** is classified as
+`CROSS_DOMAIN_RESEARCH_COMMUNICATION_IDENTITY`: a transversal institutional
+identity for research and communication across laboratories linked to existing
+domains. It is not an additional operational nucleus, independent
+administrative unit, execution authority, autonomous federative participant,
+tenant, technical namespace, independent scientific directorate, service, or
+runtime. Representation and public communication of this identity remain
+within the CMO's competence and applicable institutional approvals.
+
+| Laboratory identity | Domain | Bounded institutional scope |
+|---|---|---|
+| AI Lab | ACS | Artificial intelligence research and experimentation |
+| Quant-Labs | Trading | Quantitative research and strategy validation as a research remit, not a claim of validated strategies or performance |
+| Academic Lab | Institutional | Institutional scientific research and publications, subject to scientific, authorial, and publication review |
+
+Each laboratory remains subject to its domain's competencies and controls.
+Academic Lab is distinct from **Academy**, the proposed educational and
+certification nucleus; the laboratory classification neither renames Academy
+nor transfers its functions.
+
+**Scientific Research & Publishing** remains a BBA-Agency capability. The
+historical BBA specification, *BBA Scientific Research & Publishing*, v0.1
+(revision `658f4c83fdad64668b1b485abb822bba1f597361`), was consulted after the
+initial precheck and confirms that capability assignment. The cited revision
+is historical; its current validity has not been established. This
+institutional classification does not transfer the capability to Academic
+Lab or Institutional. Collaboration with the laboratories remains subject to
+applicable instruments and review gates; this classification does not
+authorize a service or workflow to operate.
+
+These are institutional classifications, not evidence of technical
+implementation, operational maturity, validated scientific results, or
+independent authority. CRO scientific review, human authorial approval, CTO
+acceptance, and publication authorization remain distinct applicable gates;
+none is established by this taxonomy update.
+
+#### Decision provenance and review state
+
+This local documentary candidate implements
+`AXODUS-CEO-DEC-LABS-FEDERATED-RESEARCH-DOMAINS-01` under
+`AXODUS-VP-MANDATE-INSTITUTIONAL-LABS-DOCUMENTARY-EXECUTION-01`, supplied
+directly in the activation directive and subsequent mandate text received on
+2026-12-01. That date records receipt, not the original decision date. The
+local Core wiki corroborates the laboratory-to-domain relationships and names
+Institutional as the canonical editorial source. The historical BBA
+specification cited above was consulted subsequently; it confirms BBA
+capability ownership but does not establish that the revision remains current.
+These are institutional sources, not independent scientific evidence.
+Remote currency has not been verified.
+
+Corresponding claims are recorded as AX-041–AX-046 in
+`research/claims-register.md`. WP-03 is `VP_ACCEPTED`; WP-04 is
+`CRO_SCIENTIFIC_REVIEW_APPROVED_WITH_CORRECTIONS`; C-01/C-02 are
+`VP_VERIFIED_AND_ACCEPTED`. CTO review is
+`ARCHITECTURALLY_ACCEPTED / DOCUMENTARY_ACCEPTANCE_WITH_RESERVATIONS`.
+Documentary integration by commit, push, merge, or deploy is `NOT AUTHORIZED`;
+public communication is `NOT AUTHORIZED`. Human authorial approval, scientific
+review, technical acceptance, and disclosure authorization remain separate
+gates.
+
 ## Relationship model
 
 ```text
